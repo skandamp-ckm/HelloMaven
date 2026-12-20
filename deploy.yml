@@ -1,0 +1,12 @@
+---
+- name: Deploy Maven Artifact
+  hosts: local
+  become: true
+
+  tasks:
+    - name: Copy JAR file
+      copy:
+        src: "{{ playbook_dir }}/target/HelloMaven-1.0-SNAPSHOT.jar"
+        dest: /opt/deployment/HelloMaven.jar
+        mode: '0644'
+
