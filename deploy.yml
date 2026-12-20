@@ -2,7 +2,7 @@
 - name: Deploy Maven Artifact
   hosts: local
   become: false
-  gather_artifacts: false
+  gather_facts: false
 
   tasks:
     - name: Copy JAR file
